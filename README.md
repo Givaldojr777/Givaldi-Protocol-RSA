@@ -8,25 +8,19 @@
 
 ## Overview
 
-This repository hosts the computational implementations, modular verification scripts, and experimental records supporting the manuscript **"Deterministic Sexagesimal Matrix Geometry: The $30 \times 4$ Topological Fold, Cascade Saturation Periods, and Zero-Load Factor Confinement"** (Submission ID: `408691d9-f842-4537-bc6e-d4b224d89c81`, Version `v.1.2`).
+Reference computational implementation accompanying the manuscript **"Deterministic Sexagesimal Matrix Geometry: The $30 \times 4$ Topological Fold, Cascade Saturation Periods, and Zero-Load Factor Confinement"** (Submission ID: `408691d9-f842-4537-bc6e-d4b224d89c81`, Manuscript `v1.1`).
 
-The work examines deterministic Base-60 modular structures, residue folding into a $30 \times 4$ topological matrix, cascade saturation periods, and zero-load factor confinement constraints for composite integer analysis and structured search spaces.
+The framework maps integers onto $\mathbb{Z}_{60}$ and its Base-120 cylindrical extension $M_{30\times 4}$, filtering candidates through the 16 coprime motor bases in $B_{16} = \mathbb{Z}_{60}^*$, modeling $+59 / +61$ topological fold transitions, and computing Euclidean cascade saturation levels around $k^* = \lfloor m/2 \rfloor$ along with six harmonic anchor bounds.
 
 ## Submission Status
 
 * **Journal:** *npj Artificial Intelligence* (Springer Nature)
-* **Active Version:** `v.1.2`
-* **Status:** Passed technical checks on November 24, 2026; in *Editorial Assessment*
-* **Research Framework:** Axiomatic Quantum Engineering (AQE) / Geometric Sonar Protocol
+* **Manuscript Version:** `v1.1`
+* **Status:** Passed technical checks on November 24, 2026; currently in *Editorial Assessment*
 
 ## Repository Contents
 
-Adjust the filenames and folders below to match your local repository layout:
-
 ```text
 Givaldi-Protocol-RSA/
-├── README.md          # Project overview, citation info, and submission alignment
-├── CHANGELOG.md       # Version notes across script updates and manuscript revisions
-├── LICENSE            # Repository license terms
-└── ...                # Python scripts, test cases, and result logs3. **Target Identification:** Row B-2 confirms Base 47 ($94 / 2$).
-4. **Vector Extraction:** Row A-2 yields Vector 11 ($44 / 4$).terminal. 
+├── README.md          # Documentation, submission status, and citation metadata
+└── rsa_force.py       # Reference script for B16 filtering, M_30x4 fold, cascade k*, and anchors
